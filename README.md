@@ -36,65 +36,65 @@
 <tr>
 <td width="50%" valign="top">
 
-### 🛡️ [Homingo — Personal Chief of Staff](https://github.com/shivangixTech/homingo-personal-staff)
-`FastAPI` · `LangGraph` · `React 19` · `EN / हिंदी`
-Multi-agent personal chief of staff with a 409-safe human-in-the-loop approval gate, fact-preserving Gemini guard, redacted audit log, and **30/30** automated evals.
-
-</td>
-<td width="50%" valign="top">
-
-### 🦅 [SAHASRA — Crime Intelligence OS](https://github.com/chilkotikartik/sahasra-2026)
+### [SAHASRA — Crime Intelligence OS](https://github.com/chilkotikartik/sahasra-2026)
 `TypeScript` · `AI Anomaly Detection` · `Live Dispatch`
 AI-first crime intelligence and field workflow operating system with real-time anomaly detection and dispatch coordination.
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
-### ⚡ [FactoryTwin EnergyOS](https://github.com/chilkotikartik/FactoryTwin-EnergyOS)
+### [FactoryTwin EnergyOS](https://github.com/chilkotikartik/FactoryTwin-EnergyOS)
 `TypeScript` · `Digital Twin` · `Energy Tech`
 Heat-level energy intelligence for small induction foundries — built for **Yuva Yodha Energy Tech Hackathon 2026**.
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
-### 🏥 [VitalQueue — AI-Triage Hospital OS](https://github.com/chilkotikartik/Dev-fusion)
+### [VitalQueue — AI-Triage Hospital OS](https://github.com/chilkotikartik/Dev-fusion)
 `TypeScript` · `Real-Time Triage` · `DevFusion 4.0`
 AI-triage first hospital operating system for prioritizing patient intake and real-time clinical workflows.
+
+</td>
+<td width="50%" valign="top">
+
+### [KALUDON — TRACE ANPR Command Center](https://github.com/chilkotikartik/kaludon)
+`TypeScript` · `Computer Vision` · `ANPR`
+Next-gen Automatic Number Plate Recognition and intelligent traffic surveillance command center.
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🚔 [KALUDON — TRACE ANPR Command Center](https://github.com/chilkotikartik/kaludon)
-`TypeScript` · `Computer Vision` · `ANPR`
-Next-gen Automatic Number Plate Recognition & intelligent traffic surveillance command center.
+### [SUVIDHA — Smart Urban Helpdesk](https://github.com/chilkotikartik/suvidha-hub)
+`TypeScript` · `Civic Tech` · `Smart Cities 2026`
+Award-winning civic engagement, grievance resolution, and community welfare portal.
 
 </td>
 <td width="50%" valign="top">
 
-### 🏛️ [SUVIDHA — Smart Urban Helpdesk](https://github.com/chilkotikartik/suvidha-hub)
-`TypeScript` · `Civic Tech` · `Smart Cities 2026`
-Award-winning civic engagement, grievance resolution, and community welfare portal.
+### [Sanjeevani Voice AI](https://github.com/chilkotikartik/sanjavani-ai)
+`TypeScript` · `Voice AI` · `HealthTech`
+Voice-first medical triage and hyper-local hospital navigation assistant built for India.
 
 </td>
 </tr>
 </table>
 
 <details>
-<summary><b>🚀 More Top Builds — AI, HealthTech, EdTech &amp; Research (8 repositories)</b></summary>
+<summary><b>More Top Builds — AI, HealthTech, EdTech &amp; Research (8 repositories)</b></summary>
 <br/>
 
 | Repository | Stack | Highlights |
 |---|---|---|
-| [**sanjavani-ai**](https://github.com/chilkotikartik/sanjavani-ai) | TypeScript · Voice AI | Voice-first medical triage &amp; hyper-local hospital navigation for India |
 | [**ats-resume-scorer**](https://github.com/chilkotikartik/ats-resume-scorer) | Python · Streamlit · NLP | Score resumes out of 100, match job descriptions &amp; surface ranked fixes |
 | [**himyatra**](https://github.com/chilkotikartik/himyatra) | Python | Mountain expedition &amp; connected travel safety platform |
 | [**livwell-health**](https://github.com/chilkotikartik/livwell-health) | Next.js 15 · Radix · Recharts | Full-stack health &amp; nutrition tracking ecosystem |
 | [**agentic-ai-reliability-simulation**](https://github.com/chilkotikartik/agentic-ai-reliability-simulation) | TeX · Simulation | Research &amp; simulation on compounding error and recovery in long-horizon agentic AI |
 | [**sleepercell**](https://github.com/chilkotikartik/sleepercell) | TypeScript · Monorepo | *HealthVerse* — Blockchain, AI, VR &amp; gamified wellbeing ecosystem |
+| [**Project-Sankalp**](https://github.com/chilkotikartik/Project-Sankalp) | TypeScript · AI | AI-assisted civic grievance platform with automated triage &amp; escalation |
 | [**billu-ed**](https://github.com/chilkotikartik/billu-ed) | TypeScript · PWA | *ED Cat* — Installable PWA Engineering Drawing tutor with animated lessons |
 | [**BILLI**](https://github.com/chilkotikartik/BILLI) | JavaScript · Supabase · APK | Study tracker, class alarms &amp; daily GATE prep with Android APK |
 
