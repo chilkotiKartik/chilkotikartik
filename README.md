@@ -264,6 +264,21 @@ OPEN_TO="SWE Intern · SDE · Full-Stack · AI Engineer · DevOps/Cloud · Backe
 
 </details>
 
+### `$ ls ~/projects --recent --shipped`
+
+<div align="center">
+
+| Project | What it does | Stack | Links |
+|:--|:--|:--|:--|
+| ✏️ **ED Cat** | Engineering Drawing tutor: animated pencil-and-compass lessons, a line solver and print-ready A1/A3 sheets | Next.js 16 · Clerk · Supabase · PWA | <a href="https://www.edrawing.me"><img src="https://img.shields.io/badge/LIVE-edrawing.me-00FF9C?style=flat-square&labelColor=0A0E14" alt="ED Cat live"/></a> <a href="https://github.com/chilkotiKartik/billu-ed"><img src="https://img.shields.io/badge/REPO-billu--ed-00FF9C?style=flat-square&logo=github&labelColor=0A0E14" alt="ED Cat repository"/></a> |
+| 🐱 **Billi** | Class alarms, focus timer and GATE 2027 prep with past-paper mocks, on web and Android | JavaScript · Supabase · Capacitor · Gemini | <a href="https://billi-study.netlify.app"><img src="https://img.shields.io/badge/LIVE-billi--study-00FF9C?style=flat-square&labelColor=0A0E14" alt="Billi live"/></a> <a href="https://github.com/chilkotiKartik/BILLI"><img src="https://img.shields.io/badge/REPO-BILLI-00FF9C?style=flat-square&logo=github&labelColor=0A0E14" alt="Billi repository"/></a> |
+| 📄 **ATS Resume Scorer** | Scores a resume against a job description and suggests concrete fixes | FastAPI · spaCy · Sentence-Transformers · Streamlit | <a href="https://ats-resume-score-ai.streamlit.app"><img src="https://img.shields.io/badge/LIVE-streamlit-00FF9C?style=flat-square&labelColor=0A0E14" alt="ATS Resume Scorer live"/></a> <a href="https://github.com/chilkotiKartik/ats-resume-scorer"><img src="https://img.shields.io/badge/REPO-ats--resume--scorer-00FF9C?style=flat-square&logo=github&labelColor=0A0E14" alt="ATS Resume Scorer repository"/></a> |
+| ⚡ **FactoryTwin EnergyOS** | Finds wasted energy in induction foundries and proposes a cheaper, feasible melt schedule | Next.js 16 · Drizzle · SQLite | <a href="https://github.com/chilkotiKartik/FactoryTwin-EnergyOS"><img src="https://img.shields.io/badge/REPO-FactoryTwin--EnergyOS-00FF9C?style=flat-square&logo=github&labelColor=0A0E14" alt="FactoryTwin EnergyOS repository"/></a> |
+| 🏔️ **HimYatra** | Operations platform for Himalayan trekking expeditions: capacity, guides and roles | Flask · SQLite | <a href="https://github.com/chilkotiKartik/himyatra"><img src="https://img.shields.io/badge/REPO-himyatra-00FF9C?style=flat-square&logo=github&labelColor=0A0E14" alt="HimYatra repository"/></a> |
+| 🥗 **LivWell** | Nutrition and wellness tracker with meal catalogue and live charts | Next.js 15 · Radix UI · Recharts | <a href="https://github.com/chilkotiKartik/livwell-health"><img src="https://img.shields.io/badge/REPO-livwell--health-00FF9C?style=flat-square&logo=github&labelColor=0A0E14" alt="LivWell repository"/></a> |
+
+</div>
+
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
 ## `$ git log --career --graph`
